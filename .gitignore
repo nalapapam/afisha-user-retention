@@ -1,0 +1,38 @@
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# System files
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# Local data files
+*.csv
+*.xlsx
+*.xls
+*.db
+*.sqlite
+
+# Exported notebooks / drafts
+*.html
+
+# Secrets
+*.key
+*.pem
