@@ -42,3 +42,4 @@ pip install -r requirements.txt
 jupyter notebook
 
 4. Открыть файл проекта и выполнить ячейки последовательно.
+# afisha-user-retention
